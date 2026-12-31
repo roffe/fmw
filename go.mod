@@ -6,7 +6,7 @@ require (
 	fyne.io/fyne/v2 v2.8.2
 	github.com/ebitengine/oto/v3 v3.5.1
 	github.com/roffe/browse v0.0.0-20261004104941-eb6d091b1974
-	github.com/roffe/gowgpu v0.0.0-20261116233338-127a502404a1
+	github.com/roffe/gowgpu v0.0.0-20261231023653-5566e75ca217
 	github.com/roffe/mdi3 v0.0.0-20261017000628-abdda3baa3d7
 	golang.org/x/text v0.44.0
 )
@@ -28,7 +28,7 @@ require (
 	github.com/go-text/render v0.2.1 // indirect
 	github.com/go-text/typesetting v0.3.5 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
-	github.com/gogpu/naga v0.22.4 // indirect
+	github.com/gogpu/naga v0.22.12 // indirect
 	github.com/hack-pad/go-indexeddb v0.3.2 // indirect
 	github.com/hack-pad/safejs v0.1.0 // indirect
 	github.com/jeandeaual/go-locale v0.0.0-20250612000132-0ef82f21eade // indirect
@@ -48,6 +48,6 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 )
 
-replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20261215123803-0556ae8f2f50
+replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20261231194753-d5bf2a570f3d
 
 replace github.com/go-gl/glfw/v3.4/glfw => github.com/roffe/glfw/v3.4/glfw v0.1.0-pre.2.0.20261021211529-a7e7690b3fbc
