@@ -1,7 +1,7 @@
 .PHONY: deps linux linux-static appimage install-linux windows macos android install-android clean
 
 VERSION=$(shell sed -n 's/^Version = "\(.*\)"/\1/p' cmd/fmw/FyneApp.toml)
-FFMPEG=https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.0-latest
+FFMPEG=https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest
 VULKAN_HEADERS=vulkan-sdk-1.4.363.0
 FFLIBS=avformat avcodec avutil swscale swresample
 WINCC?=x86_64-w64-mingw32-clang
@@ -44,14 +44,14 @@ endif
 .tmp/linux64:
 	rm -rf $@.part
 	mkdir -p $@.part
-	curl -fsSL $(FFMPEG)-linux64-lgpl-shared-9.0.tar.xz | tar -xJ --strip-components=1 -C $@.part
+	curl -fsSL $(FFMPEG)-linux64-lgpl-shared-9.1.tar.xz | tar -xJ --strip-components=1 -C $@.part
 	mv $@.part $@
 
 .tmp/win64:
 	mkdir -p .tmp
-	curl -fsSL -o .tmp/win64.zip $(FFMPEG)-win64-lgpl-shared-9.0.zip
+	curl -fsSL -o .tmp/win64.zip $(FFMPEG)-win64-lgpl-shared-9.1.zip
 	unzip -q -d .tmp .tmp/win64.zip
-	mv .tmp/ffmpeg-n9.0-latest-win64-lgpl-shared-9.0 $@
+	mv .tmp/ffmpeg-n9.1-latest-win64-lgpl-shared-9.1 $@
 	rm .tmp/win64.zip
 
 # BtbN has no Android builds. Static, as fyne package bundles no libraries
